@@ -35,13 +35,13 @@ ToDo-List/
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/your-username/todo-list-python.git
+git clone https://github.com/VaishnaviEllenki/DecodeLabs-Task1-VaishnaviEllenki
 ```
 
 2. Navigate to the project directory:
 
 ```bash
-cd todo-list-python
+cd DecodeLabs-Task1-VaishnaviEllenki
 ```
 
 3. Run the program:
